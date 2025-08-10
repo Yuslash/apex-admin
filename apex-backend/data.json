@@ -1,0 +1,30 @@
+[
+    {
+      "avatar": "theyguy.png",
+      "title": "To Find A Flag Inside",
+      "description": "A suspect’s abandoned laptop holds a corrupted image file, potentially hiding vital clues. The victim, a skilled tech enthusiast, had been working on a secret project before their death. This corrupted image may hold the key to unraveling the mystery. Your task is to extract the hidden flag from within the distorted file.",
+      "accordion": [
+        {
+          "id": 1,
+          "title": "Accordion Title 1",
+          "flag": ""
+        },
+        {
+          "id": 2,
+          "title": "Accordion Title 2",
+          "flag": ""
+        },
+        {
+          "id": 3,
+          "title": "Accordion Title 3",
+          "flag": ""
+        },
+        {
+          "id": 4,
+          "title": "Accordion Title 4",
+          "flag": ""
+        }
+      ]
+    }
+  ]
+  
